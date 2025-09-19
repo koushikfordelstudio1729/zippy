@@ -4,7 +4,6 @@ import 'package:device_info_plus/device_info_plus.dart';
 import 'package:dio/dio.dart';
 import 'package:dio/io.dart';
 import 'package:frovo/commons/config/api_config.dart';
-import 'package:frovo/commons/constants/app_constants.dart';
 import '../../data/providers/common_providers.dart';
 import 'package:frovo/commons/utils/services/auth_notifier.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -55,8 +54,8 @@ class DioClient {
           options.path = await _apiConfig.getApiUrl(options.path);
           _localStorageService = CentralizedLocalStorageService();
           final fcmtoken = await _localStorageService.getData('FCMTOKEN');
-          options.headers['AppName'] = AppConstants.appNameHeader;
-          options.headers['SecretKey'] = AppConstants.secretKeyHeader;
+          options.headers['AppName'] = 'frovo';
+          options.headers['SecretKey'] = 'your-secret-key';
           options.headers['DeviceInfo'] = deviceInformation;
 
           options.headers['Content-Type'] = 'application/json';

@@ -1,5 +1,4 @@
 import '../data/models/api_endpoint.dart';
-import 'app_constants.dart';
 
 class ApiEndpoints {
   static final List<ApiEndpoint> endpoints = [
@@ -580,8 +579,8 @@ class ApiEndpoints {
   );
 
   // HTTP Headers
-  static const String contentType = AppConstants.contentType;
-  static const String accept = AppConstants.accept;
-  static const String appName = AppConstants.appNameHeader;
-  static const String secretKey = AppConstants.secretKeyHeader;
+  static const String contentType = 'application/json';
+  static const String accept = 'application/json';
+  static const String appName = 'frovo';
+  static const String secretKey = 'your-secret-key';
 }

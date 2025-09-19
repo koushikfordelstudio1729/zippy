@@ -4,7 +4,6 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:frovo/commons/app/app_router.dart';
 import 'package:frovo/commons/components/backdrop_loader/app/views/backdrop_loader.dart';
-import 'package:frovo/commons/constants/app_constants.dart';
 import 'package:frovo/commons/presenters/providers/location_providers.dart';
 import 'package:frovo/commons/theming/app_theme.dart';
 import 'package:frovo/pages/home_page/app/providers/geo_fence_provider.dart';
@@ -136,7 +135,7 @@ class _AppInitializerState extends ConsumerState<AppInitializer>
     return Consumer(
       builder: (context, ref, child) {
         return MaterialApp.router(
-          title: AppConstants.appName,
+          title: 'Frovo',
           debugShowCheckedModeBanner: false,
           theme: AppTheme.lightTheme,
           routerConfig: AppRouter(ref).router,
@@ -180,7 +179,7 @@ class _AppInitializerState extends ConsumerState<AppInitializer>
 
   Future<String> fetchLatestVersion() async {
     try {
-      String versionUrl = AppConstants.VERSION_PROD_UPDATE_URL;
+      String versionUrl = 'https://your-api-endpoint.com/version';
       final response = await http.get(Uri.parse(versionUrl));
       if (response.statusCode == 200) {
         final versionData = json.decode(response.body);
@@ -219,8 +218,8 @@ class _AppInitializerState extends ConsumerState<AppInitializer>
 
   void _launchAppStore() async {
     // Replace with your app's store URL
-    const String androidStoreUrl = AppConstants.ANDROID_STORE_URL;
-    const String iosStoreUrl = AppConstants.iOS_STORE_URL;
+    const String androidStoreUrl = 'https://play.google.com/store/apps/details?id=com.frovo.app';
+    const String iosStoreUrl = 'https://apps.apple.com/app/frovo/id123456789';
 
     final url = Theme.of(context).platform == TargetPlatform.iOS
         ? iosStoreUrl

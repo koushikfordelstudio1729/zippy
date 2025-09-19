@@ -1,11 +1,10 @@
 import 'package:frovo/commons/constants/api_endpoints.dart';
-import 'package:frovo/commons/constants/app_constants.dart';
 import 'package:frovo/commons/utils/services/centralized_local_storage_service.dart';
 import '../environment/global_environment.dart';
 
 class ApiConfig {
   static final String baseUrl = GlobalEnvironment.apiBaseUrl;
-  static const int timeoutSeconds = AppConstants.networkTimeout;
+  static const int timeoutSeconds = 30;
   final CentralizedLocalStorageService _centralizedLocalStorageService;
 
   ApiConfig(this._centralizedLocalStorageService);

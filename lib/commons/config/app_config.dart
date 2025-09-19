@@ -1,9 +1,7 @@
-import 'package:frovo/commons/constants/app_constants.dart';
-
 class AppConfig {
-  static const String appName = AppConstants.appName;
-  static const String appVersion = AppConstants.appVersion;
-  static const String supportEmail = AppConstants.supportEmail;
+  static const String appName = 'Frovo';
+  static const String appVersion = '1.0.0';
+  static const String supportEmail = 'support@frovo.com';
 
   // Other global configurations
   static const bool enableCrashlytics = true;
