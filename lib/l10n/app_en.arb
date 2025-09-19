@@ -1,0 +1,11 @@
+{
+  "appName": "Frovo",
+  "loginTitle": "Login",
+  "email": "Email",
+  "password": "Password",
+  "login": "Login",
+  "logout": "Logout",
+  "updateAvailable": "Update Available",
+  "updateNow": "Update Now",
+  "notNow": "Not Now"
+}
